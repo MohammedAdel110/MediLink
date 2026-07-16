@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="logo.png" alt="MediLink Logo" width="300"/>
 
   # 💊 MediLink (formerly Pharma-Bridge)
   
